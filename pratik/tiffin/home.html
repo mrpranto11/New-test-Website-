@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pratik's Homemade Tiffin | Healthy Meals Delivered</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            scroll-behavior: smooth;
+        }
+        
+        .hero-section {
+            background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://images.unsplash.com/photo-1606787366850-de6330128bfc?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+        
+        .dish-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        
+        .testimonial-card {
+            background: linear-gradient(135deg, #f8f4e5 0%, #f5f0d1 100%);
+        }
+        
+        .menu-day {
+            transition: all 0.3s ease;
+        }
+        
+        .menu-day:hover {
+            background-color: #fef3c7;
+            transform: scale(1.02);
+        }
+    </style>
+</head>
+<body class="bg-amber-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-3">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center">
+                    <div class="w-12 h-12 rounded-full bg-amber-500 flex items-center justify-center text-white font-bold text-xl">P</div>
+                    <a href="#" class="ml-3 text-xl font-bold text-gray-800">Pratik's Homemade Tiffin</a>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="text-gray-800 hover:text-amber-600">Home</a>
+                    <a href="#about" class="text-gray-800 hover:text-amber-600">About</a>
+                    <a href="#menu" class="text-gray-800 hover:text-amber-600">Menu</a>
+                    <a href="#plans" class="text-gray-800 hover:text-amber-600">Plans</a>
+                    <a href="#contact" class="text-gray-800 hover:text-amber-600">Contact</a>
+                </div>
+                <div class="md:hidden">
+                    <button class="text-gray-800 focus:outline-none">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section py-32 text-white">
+        <div class="container mx-auto px-6 text-center">
+            <h1 class="text-4xl md:text-6xl font-bold mb-6">Healthy, Hygienic & Homemade Tiffins</h1>
+            <h2 class="text-xl md:text-2xl mb-8">Delicious meals prepared with love and delivered on time</h2>
+            <a href="#plans" class="bg-amber-500 hover:bg-amber-600 text-white font-bold py-3 px-8 rounded-full text-lg transition duration-300 inline-block">
+                Subscribe Now
+            </a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">About Us</h2>
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-8 md:mb-0 md:pr-8">
+                    <img src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" 
+                         alt="Homemade food" class="rounded-lg shadow-lg w-full h-auto">
+                </div>
+                <div class="md:w-1/2">
+                    <h3 class="text-2xl font-semibold mb-4 text-gray-800">Pratik Tapan Pattra</h3>
+                    <p class="text-gray-600 mb-4">
+                        Welcome to Pratik's Homemade Tiffin! I started this service with a simple mission: to provide 
+                        healthy, hygienic, and delicious homemade meals to people who don't have the time or means to 
+                        cook for themselves.
+                    </p>
+                    <p class="text-gray-600 mb-4">
+                        After years of seeing my friends and colleagues struggle with unhealthy takeout options, I 
+                        decided to share my family's traditional recipes with the community. Every meal is prepared 
+                        with the same care and love as we would for our own family.
+                    </p>
+                    <p class="text-gray-600">
+                        We focus on using fresh, locally-sourced ingredients to create balanced meals that are both 
+                        affordable and filling. Our kitchen follows strict hygiene standards to ensure your food is 
+                        always safe and clean.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="py-16 bg-amber-50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">Weekly Menu</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
+                <!-- Monday -->
+                <div class="menu-day bg-white p-6 rounded-lg shadow-md border-l-4 border-amber-400">
+                    <h3 class="text-xl font-bold mb-3 text-gray-800">Monday</h3>
+                    <ul class="space-y-2 text-gray-600">
+                        <li class="flex items-start">
+                            <span class="text-amber-500 mr-2">•</span> Roti
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-amber-500 mr-2">•</span> Aloo Sabji
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-amber-500 mr-2">•</span> Dal
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-amber-500 mr-2">•</span> Rice
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-amber-500 mr-2">•</span> Salad
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Tuesday -->
+                <div class="menu-day bg-white p-6 rounded-lg shadow-md border-l-4 border-green-400">
+                    <h3 class="text-xl font-bold mb-3 text-gray-800">Tuesday</h3>
+                    <ul class="space-y-2 text-gray-600">
+                        <li class="flex items-start">
+                            <span class="text-green-500 mr-2">•</span> Roti
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-green-500 mr-2">•</span> Paneer Curry
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-green-500 mr-2">•</span> Dal Fry
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-green-500 mr-2">•</span> Rice
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-green-500 mr-2">•</span> Sweet
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Wednesday -->
+                <div class="menu-day bg-white p-6 rounded-lg shadow-md border-l-4 border-orange-400">
+                    <h3 class="text-xl font-bold mb-3 text-gray-800">Wednesday</h3>
+                    <ul class="space-y-2 text-gray-600">
+                        <li class="flex items-start">
+                            <span class="text-orange-500 mr-2">•</span> Veg Pulao
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-orange-500 mr-2">•</span> Raita
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-orange-500 mr-2">•</span> Roti
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-orange-500 mr-2">•</span> Mix Veg
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Thursday -->
+                <div class="menu-day bg-white p-6 rounded-lg shadow-md border-l-4 border-red-400">
+                    <h3 class="text-xl font-bold mb-3 text-gray-800">Thursday</h3>
+                    <ul class="space-y-2 text-gray-600">
+                        <li class="flex items-start">
+                            <span class="text-red-500 mr-2">•</span> Roti
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-red-500 mr-2">•</span> Chole Masala
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-red-500 mr-2">•</span> Jeera Rice
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-red-500 mr-2">•</span> Salad
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Friday -->
+                <div class="menu-day bg-white p-6 rounded-lg shadow-md border-l-4 border-purple-400">
+                    <h3 class="text-xl font-bold mb-3 text-gray-800">Friday</h3>
+                    <ul class="space-y-2 text-gray-600">
+                        <li class="flex items-start">
+                            <span class="text-purple-500 mr-2">•</span> Roti
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-purple-500 mr-2">•</span> Veg Curry
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-purple-500 mr-2">•</span> Dal
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-purple-500 mr-2">•</span> Rice
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-purple-500 mr-2">•</span> Pickle
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Saturday -->
+                <div class="menu-day bg-white p-6 rounded-lg shadow-md border-l-4 border-blue-400">
+                    <h3 class="text-xl font-bold mb-3 text-gray-800">Saturday</h3>
+                    <ul class="space-y-2 text-gray-600">
+                        <li class="flex items-start">
+                            <span class="text-blue-500 mr-2">•</span> Veg Biryani
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-blue-500 mr-2">•</span> Raita
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-blue-500 mr-2">•</span> Salad
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Sunday Special -->
+            <div class="bg-white p-6 rounded-lg shadow-lg max-w-2xl mx-auto border-l-4 border-amber-500">
+                <h3 class="text-xl font-bold mb-3 text-gray-800">Sunday Special</h3>
+                <ul class="space-y-2 text-gray-600">
+                    <li class="flex items-start">
+                        <span class="text-amber-500 mr-2">•</span> Paneer/Chicken Curry (optional)
+                    </li>
+                    <li class="flex items-start">
+                        <span class="text-amber-500 mr-2">•</span> Roti
+                    </li>
+                    <li class="flex items-start">
+                        <span class="text-amber-500 mr-2">•</span> Rice
+                    </li>
+                    <li class="flex items-start">
+                        <span class="text-amber-500 mr-2">•</span> Sweet Dish
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Subscription Plans -->
+    <section id="plans" class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">Subscription Plans</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Daily Plan -->
+                <div class="bg-amber-50 rounded-lg shadow-lg overflow-hidden border border-amber-200 transform transition duration-500 hover:scale-105">
+                    <div class="bg-amber-400 py-4 px-6">
+                        <h3 class="text-xl font-bold text-white text-center">Daily Plan</h3>
+                    </div>
+                    <div class="p-6">
+                        <div class="text-center mb-6">
+                            <span class="text-4xl font-bold text-gray-800">₹100</span>
+                            <span class="text-gray-600">/meal</span>
+                        </div>
+                        <ul class="space-y-3 text-gray-600 mb-6">
+                            <li class="flex items-center">
+                                <i class="fas fa-check-circle text-green-500 mr-2"></i> One-time order
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check-circle text-green-500 mr-2"></i> Lunch or Dinner
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check-circle text-green-500 mr-2"></i> Free delivery (within 5km)
+                            </li>
+                        </ul>
+                        <button class="w-full bg-amber-500 hover:bg-amber-600 text-white font-bold py-2 px-4 rounded transition duration-300">
+                            Order Now
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Weekly Plan -->
+                <div class="bg-green-50 rounded-lg shadow-lg overflow-hidden border border-green-200 transform transition duration-500 hover:scale-105">
+                    <div class="bg-green-500 py-4 px-6">
+                        <h3 class="text-xl font-bold text-white text-center">Weekly Plan</h3>
+                    </div>
+                    <div class="p-6">
+                        <div class="text-center mb-6">
+                            <span class="text-4xl font-bold text-gray-800">₹600</span>
+                            <span class="text-gray-600">/week</span>
+                        </div>
+                        <ul class="space-y-3 text-gray-600 mb-6">
+                            <li class="flex items-center">
+                                <i class="fas fa-check-circle text-green-500 mr-2"></i> 7 meals (Lunch/Dinner)
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check-circle text-green-500 mr-2"></i> Save ₹100 per week
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check-circle text-green-500 mr-2"></i> Free delivery (within 8km)
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check-circle text-green-500 mr-2"></i> Priority scheduling
+                            </li>
+                        </ul>
+                        <button class="w-full bg-green-500 hover:bg-green-600 text-white font-bold py-2 px-4 rounded transition duration-300">
+                            Subscribe Now
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Monthly Plan -->
+                <div class="bg-orange-50 rounded-lg shadow-lg overflow-hidden border border-orange-200 transform transition duration-500 hover:scale-105">
+                    <div class="bg-orange-500 py-4 px-6">
+                        <h3 class="text-xl font-bold text-white text-center">Monthly Plan</h3>
+                    </div>
+                    <div class="p-6">
+                        <div class="text-center mb-6">
+                            <span class="text-4xl font-bold text-gray-800">₹2500</span>
+                            <span class="text-gray-600">- ₹3500</span>
+                        </div>
+                        <ul class="space-y-3 text-gray-600 mb-6">
+                            <li class="flex items-center">
+                                <i class="fas fa-check-circle text-green-500 mr-2"></i> 30 meals (Lunch/Dinner)
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check-circle text-green-500 mr-2"></i> Save ₹500-₹1500 per month
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check-circle text-green-500 mr-2"></i> Free delivery (within 10km)
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check-circle text-green-500 mr-2"></i> Customizable menu options
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check-circle text-green-500 mr-2"></i> Priority support
+                            </li>
+                        </ul>
+                        <button class="w-full bg-orange-500 hover:bg-orange-600 text-white font-bold py-2 px-4 rounded transition duration-300">
+                            Best Value
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-8 text-center">
+                <p class="text-gray-600">
+                    * Non-veg options available at additional cost. Delivery charges may apply beyond specified radius.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="py-16 bg-amber-50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">Why Choose Us?</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-white p-6 rounded-lg shadow-md text-center">
+                    <div class="w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-home text-amber-500 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2 text-gray-800">Homemade Taste</h3>
+                    <p class="text-gray-600">
+                        Authentic homemade flavors that remind you of your mother's cooking.
+                    </p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-lg shadow-md text-center">
+                    <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-rupee-sign text-green-500 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2 text-gray-800">Affordable Meals</h3>
+                    <p class="text-gray-600">
+                        High-quality meals at prices that won't break your budget.
+                    </p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-lg shadow-md text-center">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-clock text-blue-500 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2 text-gray-800">On-time Delivery</h3>
+                    <p class="text-gray-600">
+                        Your meal arrives fresh and hot exactly when you need it.
+                    </p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-lg shadow-md text-center">
+                    <div class="w-16 h-16 bg-red-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-heart text-red-500 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2 text-gray-800">Healthy & Hygienic</h3>
+                    <p class="text-gray-600">
+                        Strict hygiene standards and balanced nutrition in every meal.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">What Our Customers Say</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="testimonial-card p-6 rounded-lg">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 rounded-full bg-gray-300 flex items-center justify-center text-gray-600 font-bold">
+                            A
+                        </div>
+                        <div class="ml-4">
+                            <h4 class="font-bold text-gray-800">Amit Sharma</h4>
+                            <div class="flex text-amber-400">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 italic">
+                        "Best homemade food away from home. I've been a customer for 6 months and never had a bad meal. 
+                        The food tastes just like my mom used to make!"
+                    </p>
+                </div>
+                
+                <div class="testimonial-card p-6 rounded-lg">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 rounded-full bg-gray-300 flex items-center justify-center text-gray-600 font-bold">
+                            P
+                        </div>
+                        <div class="ml-4">
+                            <h4 class="font-bold text-gray-800">Priya Patel</h4>
+                            <div class="flex text-amber-400">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 italic">
+                        "Affordable and delicious meals daily! As a working professional, this service has been a 
+                        lifesaver. The monthly plan saves me money and time while keeping me healthy."
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact/Order Section -->
+    <section id="contact" class="py-16 bg-amber-50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">Place Your Order</h2>
+            
+            <div class="flex flex-col md:flex-row">
+                <div class="md:w-1/2 mb-8 md:mb-0 md:pr-8">
+                    <h3 class="text-xl font-semibold mb-4 text-gray-800">Contact Information</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-start">
+                            <i class="fas fa-phone-alt text-amber-500 mt-1 mr-3"></i>
+                            <div>
+                                <p class="text-gray-600">Phone</p>
+                                <a href="tel:+919876543210" class="text-gray-800 font-medium">+91 98765 43210</a>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-envelope text-amber-500 mt-1 mr-3"></i>
+                            <div>
+                                <p class="text-gray-600">Email</p>
+                                <a href="mailto:pratikstiffin@gmail.com" class="text-gray-800 font-medium">pratikstiffin@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fab fa-whatsapp text-green-500 text-xl mt-1 mr-3"></i>
+                            <div>
+                                <p class="text-gray-600">WhatsApp</p>
+                                <a href="https://wa.me/919876543210" class="text-gray-800 font-medium">Message us directly</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-8">
+                        <a href="https://wa.me/919876543210" class="bg-green-500 hover:bg-green-600 text-white font-bold py-3 px-6 rounded-full inline-flex items-center transition duration-300">
+                            <i class="fab fa-whatsapp text-xl mr-2"></i> Order via WhatsApp
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="md:w-1/2 bg-white p-6 rounded-lg shadow-md">
+                    <h3 class="text-xl font-semibold mb-4 text-gray-800">Order Form</h3>
+                    <form>
+                        <div class="mb-4">
+                            <label class="block text-gray-700 mb-2" for="name">Full Name</label>
+                            <input type="text" id="name" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-500">
+                        </div>
+                        <div class="mb-4">
+                            <label class="block text-gray-700 mb-2" for="phone">Phone Number</label>
+                            <input type="tel" id="phone" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-500">
+                        </div>
+                        <div class="mb-4">
+                            <label class="block text-gray-700 mb-2" for="address">Delivery Address</label>
+                            <textarea id="address" rows="3" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-500"></textarea>
+                        </div>
+                        <div class="mb-4">
+                            <label class="block text-gray-700 mb-2" for="plan">Select Plan</label>
+                            <select id="plan" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-500">
+                                <option value="">-- Select a plan --</option>
+                                <option value="daily">Daily Plan (₹100/meal)</option>
+                                <option value="weekly">Weekly Plan (₹600)</option>
+                                <option value="monthly_veg">Monthly Veg Plan (₹2500)</option>
+                                <option value="monthly_nonveg">Monthly Non-Veg Plan (₹3500)</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="w-full bg-amber-500 hover:bg-amber-600 text-white font-bold py-3 px-4 rounded-lg transition duration-300">
+                            Place Order
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-4 md:mb-0">
+                    <div class="flex items-center">
+                        <div class="w-10 h-10 rounded-full bg-amber-500 flex items-center justify-center text-white font-bold">P</div>
+                        <span class="ml-3 text-xl font-bold">Pratik's Homemade Tiffin</span>
+                    </div>
+                    <p class="mt-2 text-gray-400">Healthy, Hygienic & Homemade Meals</p>
+                </div>
+                
+                <div class="flex space-x-6 mb-4 md:mb-0">
+                    <a href="#" class="text-gray-400 hover:text-white transition duration-300">
+                        <i class="fab fa-facebook-f text-xl"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white transition duration-300">
+                        <i class="fab fa-instagram text-xl"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white transition duration-300">
+                        <i class="fab fa-twitter text-xl"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white transition duration-300">
+                        <i class="fab fa-whatsapp text-xl"></i>
+                    </a>
+                </div>
+                
+                <div class="text-gray-400 text-sm">
+                    <p>© 2025 Pratik's Homemade Tiffin. All rights reserved.</p>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-6 pt-6 text-center text-gray-400 text-sm">
+                <p>Made with <i class="fas fa-heart text-red-400"></i> by Pratik Tapan Pattra</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Simple JavaScript for mobile menu toggle
+        document.addEventListener('DOMContentLoaded', function() {
+            const mobileMenuButton = document.querySelector('.md\\:hidden button');
+            const navLinks = document.querySelector('.hidden.md\\:flex');
+            
+            mobileMenuButton.addEventListener('click', function() {
+                navLinks.classList.toggle('hidden');
+                navLinks.classList.toggle('flex');
+                navLinks.classList.toggle('flex-col');
+                navLinks.classList.toggle('absolute');
+                navLinks.classList.toggle('top-16');
+                navLinks.classList.toggle('left-0');
+                navLinks.classList.toggle('right-0');
+                navLinks.classList.toggle('bg-white');
+                navLinks.classList.toggle('shadow-md');
+                navLinks.classList.toggle('p-4');
+                navLinks.classList.toggle('space-y-4');
+                navLinks.classList.toggle('space-x-0');
+                navLinks.classList.toggle('md:space-x-8');
+                navLinks.classList.toggle('md:flex-row');
+            });
+            
+            // Smooth scrolling for anchor links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    
+                    document.querySelector(this.getAttribute('href')).scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                    
+                    // Close mobile menu if open
+                    if (!navLinks.classList.contains('hidden')) {
+                        navLinks.classList.add('hidden');
+                        navLinks.classList.remove('flex', 'flex-col', 'absolute', 'top-16', 'left-0', 'right-0', 'bg-white', 'shadow-md', 'p-4', 'space-y-4', 'space-x-0');
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
